@@ -8,5 +8,6 @@ It is already operational!
 
 Here are some snapshots:
 
-![](https://github.com/dotnetmobile/MiaMiam/blob/master/data/pictures/MiaMiam_Entry.png)
+![List of all recipes](https://github.com/dotnetmobile/MiaMiam/blob/master/data/pictures/MiaMiam_Entry.png)
 
+![Details of a recipe](https://raw.githubusercontent.com/dotnetmobile/MiaMiam/master/data/pictures/BeignetAlsacien.png)
